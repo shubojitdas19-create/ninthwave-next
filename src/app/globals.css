@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-navy: #101820;
+  --color-harbour: #1a2733;
+  --color-teal: #72b9c9;
+  --color-deep-teal: #2e7f93;
+  --color-gold: #e8c98b;
+  --color-deep-gold: #9f7b3a;
+  --color-cloud: #f5f5f2;
+  --color-storm: #8c99a6;
+
+  --font-display: var(--font-space-grotesk);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-mono);
+}
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #101820;
+  color: #f5f5f2;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-space-grotesk), system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Subtle architectural grid overlay */
+.bg-tech-grid {
+  background-image:
+    linear-gradient(to right, rgba(114, 185, 201, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(114, 185, 201, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Custom subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #101820;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a2733;
+  border-radius: 9999px;
+  border: 2px solid #101820;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2e7f93;
+}
