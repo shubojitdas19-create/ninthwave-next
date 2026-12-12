@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title: "Ninthwave — Technology & Digital Systems",
   description:
     "The technology behind your next wave. Websites, custom software, practical AI & automation, and digital products — built around how your business actually works.",
-  metadataBase: new URL("https://ninthwave.in"),
+  metadataBase: new URL("https://www.ninthwave.in"),
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -30,13 +30,14 @@ export const metadata: Metadata = {
     title: "Ninthwave — Technology & Digital Systems",
     description:
       "The technology behind your next wave. Websites, online stores, custom software, and practical AI & automation — built around how your business actually works.",
-    url: "https://ninthwave.in",
+    url: "https://www.ninthwave.in",
     siteName: "Ninthwave",
     locale: "en_IN",
     type: "website",
     images: [
       {
         url: "/og-preview.jpg",
+        secureUrl: "https://www.ninthwave.in/og-preview.jpg",
         width: 1200,
         height: 630,
         type: "image/jpeg",
