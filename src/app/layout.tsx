@@ -27,13 +27,52 @@ export const metadata: Metadata = {
     apple: "/apple-touch-icon.png",
   },
   openGraph: {
-    title: "Ninthwave — The technology behind your next wave.",
+    title: "Ninthwave — Technology & Digital Systems",
     description:
-      "Our full digital home is in the workshop. We're live and shipping websites, business software, and practical automation.",
+      "The technology behind your next wave. Websites, online stores, custom software, and practical AI & automation — built around how your business actually works.",
     url: "https://ninthwave.in",
     siteName: "Ninthwave",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/og-preview.jpg",
+        width: 1200,
+        height: 630,
+        type: "image/jpeg",
+        alt: "Ninthwave — Technology & Digital Systems. Websites, Online Stores, Software, Automation.",
+      },
+      {
+        url: "/og-square.jpg",
+        width: 1080,
+        height: 1080,
+        type: "image/jpeg",
+        alt: "Ninthwave — Technology & Digital Systems",
+      },
+    ],
+    videos: [
+      {
+        url: "/og-preview.mp4",
+        secureUrl: "https://ninthwave.in/og-preview.mp4",
+        type: "video/mp4",
+        width: 1200,
+        height: 630,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ninthwave — Technology & Digital Systems",
+    description:
+      "The technology behind your next wave. Websites, online stores, custom software, and practical AI & automation.",
+    images: [
+      {
+        url: "/og-preview.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Ninthwave — Technology & Digital Systems",
+      },
+    ],
   },
 };
 
