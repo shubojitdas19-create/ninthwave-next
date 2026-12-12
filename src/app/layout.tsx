@@ -42,22 +42,6 @@ export const metadata: Metadata = {
         type: "image/jpeg",
         alt: "Ninthwave — Technology & Digital Systems. Websites, Online Stores, Software, Automation.",
       },
-      {
-        url: "/og-square.jpg",
-        width: 1080,
-        height: 1080,
-        type: "image/jpeg",
-        alt: "Ninthwave — Technology & Digital Systems",
-      },
-    ],
-    videos: [
-      {
-        url: "/og-preview.mp4",
-        secureUrl: "https://ninthwave.in/og-preview.mp4",
-        type: "video/mp4",
-        width: 1200,
-        height: 630,
-      },
     ],
   },
   twitter: {
