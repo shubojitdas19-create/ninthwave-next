@@ -1,15 +1,16 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { ArrowUpRight } from "lucide-react";
 import Magnetic from "@/components/motion/Magnetic";
 import SoundToggle from "@/components/motion/SoundToggle";
 
 const LINKS = [
-  { href: "#services", label: "Services" },
-  { href: "#manifesto", label: "Manifesto" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#services", label: "Services" },
+  { href: "/#manifesto", label: "Manifesto" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 export default function Navbar() {
@@ -72,7 +73,7 @@ export default function Navbar() {
               : "border-transparent bg-transparent"
           }`}
         >
-          <a href="#top" className="flex items-center" aria-label="Ninthwave home" onClick={() => setOpen(false)}>
+          <Link href="/" className="flex items-center" aria-label="Ninthwave home" onClick={() => setOpen(false)}>
             <Image
               src="/brand/ninthwave-horizontal-color-on-dark.svg"
               alt="Ninthwave"
@@ -81,7 +82,7 @@ export default function Navbar() {
               priority
               className="h-6 w-auto sm:h-7"
             />
-          </a>
+          </Link>
 
           <nav aria-label="Primary" className="hidden items-center gap-8 md:flex">
             {LINKS.map((link) => (
@@ -98,7 +99,7 @@ export default function Navbar() {
             <span className="hidden sm:block">
               <Magnetic strength={0.25}>
                 <a
-                  href="#contact"
+                  href="/#contact"
                   className="press inline-flex items-center gap-1.5 rounded-full bg-teal px-5 py-2.5 text-sm font-semibold whitespace-nowrap text-navy hover:bg-gold"
                 >
                   <span className="roll">

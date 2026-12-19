@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { MapPin } from "lucide-react";
 import SplitText from "@/components/motion/SplitText";
 import LiveClock from "@/components/motion/LiveClock";
@@ -31,9 +32,23 @@ export default function Footer() {
         </p>
       </div>
       <div className="relative border-t border-teal/10">
-        <p className="mx-auto max-w-7xl px-5 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-xs text-storm sm:px-8">
-          The technology behind your next wave.
-        </p>
+        <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-5 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-xs text-storm sm:flex-row sm:items-center sm:px-8">
+          <p>© {new Date().getFullYear()} Ninthwave · The technology behind your next wave.</p>
+          <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <Link href="/terms" className="transition-colors hover:text-cloud">
+              Terms &amp; Conditions
+            </Link>
+            <Link href="/privacy" className="transition-colors hover:text-cloud">
+              Privacy Policy
+            </Link>
+            <Link href="/refund-policy" className="transition-colors hover:text-cloud">
+              Refund Policy
+            </Link>
+            <Link href="/delivery-policy" className="transition-colors hover:text-cloud">
+              Delivery Policy
+            </Link>
+          </nav>
+        </div>
       </div>
     </footer>
   );
