@@ -33,7 +33,7 @@ export default function Footer() {
       </div>
       <div className="relative border-t border-teal/10">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-4 px-5 py-5 pb-[max(1.25rem,env(safe-area-inset-bottom))] text-xs text-storm sm:flex-row sm:items-center sm:px-8">
-          <p>© {new Date().getFullYear()} Ninthwave · The technology behind your next wave.</p>
+          <p>© 2026 Ninthwave · The technology behind your next wave.</p>
           <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-5 gap-y-2">
             <Link href="/terms" className="transition-colors hover:text-cloud">
               Terms &amp; Conditions
